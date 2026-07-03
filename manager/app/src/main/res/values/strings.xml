@@ -294,5 +294,6 @@
     <string name="webui_external_link_warning_title">External Link</string>
     <string name="webui_external_link_warning_message">You are about to leave the module WebUI and open an external link:</string>
     <string name="webui_go_back">Go Back</string>
-    <string name="webui_open_in_browser">Open in Browser</string>
+    <string name="webui_open_in_external">Open in External</string>
+    <string name="webui_external_link_no_app">No app found to open this link</string>
 </resources>

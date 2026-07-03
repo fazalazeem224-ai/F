@@ -117,7 +117,7 @@ internal fun createWebChromeClient(
  */
 internal fun isInternalUrl(url: Uri): Boolean {
     val host = url.host ?: return false
-    val isTrustedWebUi = host.equals(WEBUI_DOMAIN, ignoreCase = true)
-    val isLoopback = host.equals("localhost", ignoreCase = true) || host == "127.0.0.1" || host == "[::1]"
+    val isTrustedWebUi = host.equals(other = WEBUI_DOMAIN, ignoreCase = true) && url.scheme.equals(other = "https", ignoreCase = true)
+    val isLoopback = host.equals(other = "localhost", ignoreCase = true) || host == "127.0.0.1" || host == "[::1]"
     return isTrustedWebUi || isLoopback
 }

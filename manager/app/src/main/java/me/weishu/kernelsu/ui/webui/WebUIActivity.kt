@@ -1,6 +1,7 @@
 package me.weishu.kernelsu.ui.webui
 
 import android.annotation.SuppressLint
+import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.content.SharedPreferences
 import android.os.Bundle
@@ -123,7 +124,9 @@ private fun MainContent(activity: ComponentActivity, onFinish: () -> Unit) {
                     try {
                         val intent = Intent(Intent.ACTION_VIEW, effect.url.toUri())
                         activity.startActivity(intent)
-                    } catch (_: Exception) { }
+                    } catch (_: ActivityNotFoundException) {
+                        Toast.makeText(activity, R.string.webui_external_link_no_app, Toast.LENGTH_SHORT).show()
+                    }
                 }
             }
         }

@@ -171,7 +171,7 @@ private fun ExternalLinkWarningMaterial(
                         modifier = Modifier.weight(1f),
                     ) {
                         androidx.compose.material3.Text(
-                            text = stringResource(R.string.webui_open_in_browser),
+                            text = stringResource(R.string.webui_open_in_external),
                         )
                     }
                 }
@@ -252,7 +252,7 @@ private fun ExternalLinkWarningMiuix(
                     Spacer(modifier = Modifier.width(20.dp))
                     top.yukonga.miuix.kmp.basic.TextButton(
                         onClick = { dispatch(WebUIIntent.ExternalLinkOpenBrowser(url)) },
-                        text = stringResource(R.string.webui_open_in_browser),
+                        text = stringResource(R.string.webui_open_in_external),
                         modifier = Modifier.weight(1f),
                         colors = top.yukonga.miuix.kmp.basic.ButtonDefaults.textButtonColorsPrimary(),
                     )
